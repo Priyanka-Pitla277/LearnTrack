@@ -3,6 +3,7 @@
 **LearnTrack** is a centralized Learning Management System (LMS) designed to streamline the academic journey by
 connecting students with educational content while providing administrators with robust oversight capabilities.
 
+
 ---
 
 ## 1. Core Objectives
